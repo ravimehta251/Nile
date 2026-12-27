@@ -1,0 +1,12 @@
+.env
+.env.*
+*.env
+*.env.local
+!.env.example
+target/
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
